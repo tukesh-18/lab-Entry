@@ -1,12 +1,96 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Name: Tukesh Shesherao Kachhave
+Email : tukeshsk1807@gmail.com
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+Features
+1)  Authentication
+
+        Hardcoded credentials: admin / lab123
+
+        Form validation with error handling
+
+        Unlock animation with smooth transitions
+
+        Loading states & error messages
+2) Time Management
+
+        10-minute allocated session (configurable)
+
+        Real-time countdown display
+
+        Time persists when exiting & re-entering
+
+        Automatic logout when time expires
+
+        Blocked re-entry after timeout
+
+3)  Visual Animations
+
+        Center-circle unlock animation with sliding doors
+
+        Countdown color-coded (🟢 green → 🟡 yellow → 🔴 red)
+
+        Modern glassmorphism UI design
+
+        Responsive layout for all screen sizes
+
+4)  Lab Interface
+
+            Clean dashboard with session status
+
+            Real-time clock + countdown
+
+            Exit button to return to login
+
+            Activity log & warning system (extensible)
+
+5) Code Quality
+
+        Modular architecture (components & hooks)
+
+        Custom timer hook (useTimer)
+
+        Centralized configuration constants
+
+        Utility functions for formatting & logic
+
+        Optimized re-renders & effect cleanup
+
+#### Usage
+
+    Start the application:
+
+        npm install
+        npm run dev
+
+    Enter credentials:
+
+        Username: admin
+
+        Password: lab123
+
+    On success:
+
+        Watch unlock animation
+
+        Access the lab interface
+
+        Countdown begins (10 mins)
+
+    Exit button:
+
+        Returns to login
+
+        Timer continues counting down
+
+    Timeout:
+
+        Automatic logout
+
+        System blocks further logins
+
+        
