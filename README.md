@@ -2,9 +2,15 @@
 Name: Tukesh Shesherao Kachhave
 Email : tukeshsk1807@gmail.com
 
+username: admin
+password: lab123
 
+video link : https://drive.google.com/drive/folders/1TFFDHXqBZ7eM9BX5kHc3zFRPa6EDK8Kc?usp=sharing
 
-
+Tech Stack : 
+   React-vite
+   tailwind css
+   lucide-react
 
 Features
 1)  Authentication
